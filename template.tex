@@ -1,0 +1,187 @@
+%% start of file `template.tex'.
+%% Copyright 2006-2015 Xavier Danaux (xdanaux@gmail.com).
+%
+% This work may be distributed and/or modified under the
+% conditions of the LaTeX Project Public License version 1.3c,
+% available at http://www.latex-project.org/lppl/.
+
+
+\documentclass[11pt,a4paper,sans]{moderncv}        % possible options include font size ('10pt', '11pt' and '12pt'), paper size ('a4paper', 'letterpaper', 'a5paper', 'legalpaper', 'executivepaper' and 'landscape') and font family ('sans' and 'roman')
+
+% moderncv themes
+\moderncvstyle{casual}                             % style options are 'casual' (default), 'classic', 'banking', 'oldstyle' and 'fancy'
+\moderncvcolor{blue}                               % color options 'black', 'blue' (default), 'burgundy', 'green', 'grey', 'orange', 'purple' and 'red'
+%\renewcommand{\familydefault}{\sfdefault}         % to set the default font; use '\sfdefault' for the default sans serif font, '\rmdefault' for the default roman one, or any tex font name
+%\nopagenumbers{}                                  % uncomment to suppress automatic page numbering for CVs longer than one page
+
+% character encoding
+%\usepackage[utf8]{inputenc}                       % if you are not using xelatex ou lualatex, replace by the encoding you are using
+%\usepackage{CJKutf8}                              % if you need to use CJK to typeset your resume in Chinese, Japanese or Korean
+
+% adjust the page margins
+\usepackage[scale=0.85]{geometry}
+%\setlength{\hintscolumnwidth}{3cm}                % if you want to change the width of the column with the dates
+%\setlength{\makecvtitlenamewidth}{10cm}           % for the 'classic' style, if you want to force the width allocated to your name and avoid line breaks. be careful though, the length is normally calculated to avoid any overlap with your personal info; use this at your own typographical risks...
+
+\usepackage[utf8]{inputenc}
+\usepackage[frenchb, USenglish]{babel}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+
+% personal data
+\name{Michka}{Popoff}
+% \photo[128pt][0pt]{photo.jpg}                       % optional, remove / comment the line if not wanted; '64pt' is the height the picture must be resized to, 0.4pt is the thickness of the frame around it (put it to 0pt for no frame) and 'picture' is the name of the picture file
+
+% bibliography adjustements (only useful if you make citations in your resume, or print a list of publications using BibTeX)
+%   to show numerical labels in the bibliography (default is to show no labels)
+\makeatletter\renewcommand*{\bibliographyitemlabel}{\@biblabel{\arabic{enumiv}}}\makeatother
+%   to redefine the bibliography heading string ("Publications")
+%\renewcommand{\refname}{Articles}
+
+% bibliography with mutiple entries
+%\usepackage{multibib}
+%\newcites{book,misc}{{Books},{Others}}
+%----------------------------------------------------------------------------------
+%            content
+%----------------------------------------------------------------------------------
+\begin{document}
+%\begin{CJK*}{UTF8}{gbsn}                          % to typeset your resume in Chinese using CJK
+%-----       resume       ---------------------------------------------------------
+\makecvtitle
+
+\vspace*{-12mm}
+
+Adresse\newline{}
+Contact\newline{}
+https://github.com/iMichka\newline{}
+Luxembourgish citizenship\newline{}
+39 years old
+
+\section{Main skills}
+\cvlistitem{More than 13 years of dev / devops / cloud and software architecture experience. }
+\cvlistitem{Cloud infrastructure / architecture / performance optimisation / finops. }
+\cvlistitem{2 years of team management experience. }
+
+\section{Professional Experience}
+\cventry{Since 2022}{Lead DevOps}{TotalEnergies - WayKonect}{Lille, France}{}{%
+Manager of the DevOps, Ops and DBA team (15 team members), with 6 offshore members in Mauritius.\newline{}
+Responsible for the Mobility Business Platform operating over 5 countries (100.000 B2B users, more than 1 million fuel and EV cards).\newline{}
+Stack: AWS and ECS, Azure and Kubernetes. Java, Python, .Net, iOs/Android, react.\newline{}
+\vspace*{-3mm}
+\begin{itemize}
+\item Onboarding and offboarding of team members. Technical interviews.
+\item Helping team members grow / mentoring.
+\item Strategy definition and planning with the architecture team.
+\item Architecture reviews
+\item Providing infrastructure and pipelines for 7 feature teams (mostly for .Net and Java applications).
+\item Day to day management of the team: ticket follow up, sprint plannings and reviews.
+\item Level 3 support for production incidents.
+\item Cost monitoring / optimisation. FinOps manager.
+\item Contract negotiation with PAAS/SAAS providers (Confluent, Mongo, Neo4j, InfluxDB, Dynatrace, ...)
+\end{itemize}
+}
+\cventry{2019 - 2022}{Senior Software Engineer}{TotalEnergies - WayKonect}{Lille, France}{}{%
+Maintenance, development and deployment of more than 10 microservices (data processing and APIs) for the Data and Innovation Lab team.\newline{}
+\vspace*{-3mm}
+\begin{itemize}
+\item Migration of the legacy services from virtual machines to Kubernetes.
+\item Setup of pipelines for all the data projects: build, deployment, code quality, tests, ....
+\item Data analysis and R\&D. Load testing and database performance testing.
+\item \textbf{Technical stack: Python 3, NumPy, Pandas, Pylint, MyPy, Neo4j, InfluxDB, MSSQL, MongoDB, Azure, DataBricks, Kubernetes, Terraform.}
+\end{itemize}
+}
+\cventry{2017 - 2019}{Data Analyst}{equensWorldline}{Brussels, Belgium}{}{%
+Maintenance of the electronic payment fraud detection platform, in the Fraud and Risk Management team, for more than 50 B2B customers throughout Europe.\newline{}
+\vspace*{-3mm}
+\begin{itemize}
+\item Live implementation of new fraud detection rules on the payment network (Visa, Mastercard, ..).
+\item Migration of the legacy platform to a new platform (from SAS to Python).
+\item Management of 3 external consultants: two offshore (India) and one in France.
+\item Pre-sales and post-sales (meeting with customers, demos, technical support).
+\item \textbf{Technical stack: Python 3, NumPy, Pandas, SAS.}
+\end{itemize}
+}
+\cventry{2015 - 2017}{Software Developer}{JPK Instruments AG}{Berlin, Germany}{}{%
+Development of the control software for atomic force microscopes and optical tweezers.\newline{}
+\vspace*{-3mm}
+\begin{itemize}
+\item Implementation of new features / bugfixing / collaboration with customers and application engineers.
+\item Migration of the JPK software from Java 6 to 8, and from 32 to 64 bit for the Windows version.
+\item In charge of the Debian packaging and the maintenance of the Redmine bugtracker.
+\item \textbf{Technical stack: Java 6 and 8, Swing, Python 2, Ubuntu 6.04 to 14.04, Docker.}
+\end{itemize}
+}
+\cventry{2011 - 2014}{Ph.D.}{Université Lille 1 / CNRS}{Lille, France}{}{
+Ph.D. in the Laboratory of Cellular Microbiology of Infectious Pathogens (CMIP, Institut Pasteur) and in the Institute of Electronics, Microelectronics and Nanotechnologies (IEMN)\newline{}
+Subject: \emph{Modeling the electrostatic forces and elastic properties of membranes on living cells at the nanoscale.}\newline{}
+\vspace*{-3mm}
+\begin{itemize}
+\item Python software development for analysis of atomic force microscopy data.
+\item Usage of the HDF5 file format and parallelisation to process huge quantities of data.
+\item \textbf{Technical stack: Python 2, PyQt, NumPy, HDF5, Matplotlib, VTK, ITK.}
+\end{itemize}
+}
+
+\section{Education}
+\cventry{2011 - 2014}{Ph.D.}{Université Lille 1}{}{}{\emph{Micro and Nanotechnologies, Acoustics and Telecommunications}}
+\cventry{2009 - 2011}{Master of Physics}{Université Lille 1}{}{}{\emph{Biophysics and Medical Physics}}
+\cventry{2006 - 2009}{Bachelor of Physics}{Université Lille 1}{}{}{}
+
+\section{Languages}
+\cvitem{}{French: Native language. German, English, Luxembourgish: Fluent}
+
+\section{Open source related work and roles}
+\cvitem{Homebrew}{Member of the technical committee since February 2019. \newline{}Maintainer since February 2013.\newline{}https://github.com/Homebrew.}
+\cvitem{pygccxml}{Lead maintainer since 2014.\newline{}https://github.com/gccxml/pygccxml.}
+\cvitem{ITK}{Contributed between 2011 and 2014.\newline{}http://www.itk.org.}
+
+\section{Key Tech Skills}
+\cvdoubleitem{Cloud:}{Azure}{Others:}{AWS, GCP}
+\cvdoubleitem{Platforms:}{Mac, Linux, Windows}{}{}
+\cvdoubleitem{CI/CD:}{GitHub Actions, Azure DevOps}{Others:}{SonarCloud}
+\cvdoubleitem{Monitoring:}{Grafana, Dynatrace}{Others:}{Application Insights}
+\cvdoubleitem{Languages:}{Python (13 years), Java (3 years)}{Others:}{Terraform, Ruby, C, C\#, C++}
+\cvdoubleitem{Data storage:}{Oracle SQL, MSSQL, Neo4j, InfluxDB}{Others:}{Redis, MongoDB, ELK}
+\cvdoubleitem{Data streams}{Service Bus}{Others:}{Kafka}
+\cvdoubleitem{Packaging:}{Homebrew, Debian, Pypi}{}{}
+\cvdoubleitem{Tools:}{Kubernetes, Docker, Git}{Others:}{Jira, Github}
+
+\section{Interests}
+\cvitem{Sports}{Running: marathon, trail running. Cycling, tennis, climbing... }
+\cvitem{Others}{Computer games.}
+
+\section{Publications and Communications}
+\cvitem{Talk}{Homebrew: improved Linux support (and a historical review of our Linux CI).\newline{}https://www.youtube.com/watch?v=DNlJH0plQBc\newline{}PackagingCon 2021, Online}
+\cvitem{Talk}{Wrapping C and C++ Libraries with CastXML.\newline{}B. King, B. Hoffman, \underline{M. McCormick}, Michka Popoff.\newline{}SciPy 2015, Austin, Texas, USA}
+\cvitem{Poster}{pyAF : an atomic force curve analysis software.\newline{}\underline{M. Popoff}, S. Janel, S. Bovio, V. Dupres, Y. Ciczora and F. Lafont.\newline{}EuroPython 2014, Berlin, Germany}
+\cvitem{Book}{Contributed to the \emph{ITK Software Guide Book 1 (Introduction and Development Guidelines) and 2 (Design and Functionality)}, ITK 4.7 edition (January 16, 2015)\newline{}Kitware, Incorporated.\newline{}Hans J. Johnson, Matthew M. McCormick, Luis Ibanez.}
+\cvitem{Others}{5 research articles in international scientific peer-reviewed journals, 1 talk and 2 posters at international scientific conferences.}
+
+\section{Teaching and diffusion of scientific knowledge}
+\cventry{2012 - 2014}{Instructor at the IUT (Institut Universitaire de Technologie)}{Lille}{}{}{Lectures, tutorials and practical work in electronics (1\textsuperscript{st} year DUT (Technical University Diploma))}
+\cventry{2011 - 2014}{Diffusion of scientific knowledge}{Lille}{}{}{Participation in different projects like \emph{"Apprentis Chercheurs"} and \emph{"Nanoécole"}, aimed at broadcasting scientific knowledge to high school students.}
+
+
+
+% Publications from a BibTeX file without multibib
+%  for numerical labels: \renewcommand{\bibliographyitemlabel}{\@biblabel{\arabic{enumiv}}}% CONSIDER MERGING WITH PREAMBLE PART
+%  to redefine the heading string ("Publications"): \renewcommand{\refname}{Articles}
+\nocite{*}
+\bibliographystyle{plain}
+\bibliography{publications}                        % 'publications' is the name of a BibTeX file
+
+% Publications from a BibTeX file using the multibib package
+%\section{Publications}
+%\nocitebook{book1,book2}
+%\bibliographystylebook{plain}
+%\bibliographybook{publications}                   % 'publications' is the name of a BibTeX file
+%\nocitemisc{misc1,misc2,misc3}
+%\bibliographystylemisc{plain}
+%\bibliographymisc{publications}                   % 'publications' is the name of a BibTeX file
+
+\clearpage
+%\clearpage\end{CJK*}                              % if you are typesetting your resume in Chinese using CJK; the \clearpage is required for fancyhdr to work correctly with CJK, though it kills the page numbering by making \lastpage undefined
+\end{document}
+
+
+%% end of file `template.tex'.
